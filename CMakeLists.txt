@@ -51,3 +51,6 @@ gtest_discover_tests(test_scheduler)
 
 add_executable(benchmark_scheduler benchmarks/benchmark_scheduler.cpp)
 target_link_libraries(benchmark_scheduler PRIVATE scheduler_core)
+
+add_executable(bookmyshow_demo examples/bookmyshow_demo.cpp)
+target_link_libraries(bookmyshow_demo PRIVATE scheduler_core)

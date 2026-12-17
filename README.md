@@ -37,6 +37,7 @@ cmake -S . -B build -DCMAKE_BUILD_TYPE=Release
 cmake --build build -j
 ctest --test-dir build --output-on-failure
 ./build/benchmark_scheduler
+./build/bookmyshow_demo
 ```
 
 ### Race-Condition Check (Linux / WSL2 with ThreadSanitizer)
@@ -84,6 +85,8 @@ task-scheduler/
 │   └── wal.cpp               # Append-only WAL persistence and log replay
 ├── tests/
 │   └── test_scheduler.cpp    # GoogleTest suite (priority, delay, TTL, cancel, concurrency, WAL)
+├── examples/
+│   └── bookmyshow_demo.cpp   # Real-world seat-locking, payment timeout & crash-recovery demo
 └── benchmarks/
     └── benchmark_scheduler.cpp # Multi-threaded throughput & tail-latency benchmark
 ```
