@@ -1,0 +1,7 @@
+build/
+cmake-build-*/
+*.log
+*.exe
+*.out
+.vscode/
+.idea/
